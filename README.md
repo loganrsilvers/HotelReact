@@ -21,6 +21,12 @@ Then open the address it prints. Your progress is saved in the browser.
 | `npm test` | Checks the game rules and every lesson's answers |
 | `npm run build` | Makes a version to publish, in `dist/` |
 
+## Publish it
+
+GitHub Pages can't run the source files directly. They have to be built first, and `.github/workflows/pages.yml` does that on every push to `main`.
+
+Set it up once: in the repository on GitHub, open **Settings > Pages** and set **Source** to **GitHub Actions**. After that, every push publishes the game. You can watch it happen in the **Actions** tab.
+
 ## How to play
 
 Each lesson starts with something going wrong in the hotel. You fix it by filling in one small piece of code at a time, and wrong answers get an explanation of what happened.
